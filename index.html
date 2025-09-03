@@ -43,7 +43,7 @@
       <div class="wp"><img id="imgdua" src="https://feeldreams.github.io/maukahkamu/wpdua.jpg"/></div>
       <img class="stiker fade-in" src="https://feeldreams.github.io/pusn.gif"/>
       <h2 class="title"><i>Sebenernya..</i></h2>
-      <p class="slide-right">Aku suka sama <b class="lingkar">kamu</b> :(</p>
+      <p class="slide-right">Aku suka sama <b class="lingkar">kamu</b> 💖</p>
   </section>
   
   <section>
@@ -51,24 +51,12 @@
       <p id="teksnimasi">Kalo kamu tanya kenapa aku suka sama kamu, itu karena aku punya rasa nyaman tersendiri yang ga akan aku temui di mana pun.<br><br><b><i>Kamu Tau?</i></b><br>Gaada yang bisa bikin aku nyaman selain kamu..<br><br>Dan karena mengenalimu, aku merasakan apa itu kenyamanan, apa itu kebahagiaan, dan kamu sekaligus rumah bagiku :)</p>
   </section>
   
-  <section>
-  	<div class="wp"><img id="imgempat" src="https://feeldreams.github.io/maukahkamu/wpempat.jpg"/></div>
-      <img class="stiker fade-in" src="https://feeldreams.github.io/bunga.gif"/>
-      <h2 class="title"><i>Intinya,</i></h2>
-      <p class="slide-right"><b>Kamu Mau Gak<br>Jadi Pacar Aku? 💖</b></p>
-      <div id="Tombol">
-       <a id="By" onClick="fungsimau()">Mau</a>
-       <a id="Bn" onClick="fungsigamau()">Gamau</a>
-     </div>
-  </section>
-  
   <section id="iniakhir">
   	<div class="wp" id="wpakhir"><img src="https://feeldreams.github.io/maukahkamu/wplima.jpg"/></div>
       <img id="stikerakhir" class="stiker fade-in" src="https://feeldreams.github.io/g5.gif"/>
-      <img id="stikerakhir2" style="display:none" src="https://feeldreams.github.io/emawh.gif"/>
-      <h1 id="judulakhir"></h1>
-      <p id="kalimatakhir"></p>
-      <p id="palingakhir"></p>
+      <h1 id="judulakhir">Intinya...</h1>
+      <p id="kalimatakhir"><b>Kamu mau gak<br>jadi pacar aku?💕</b></p>
+      <p id="palingakhir">Jawabnya langsung ke WhatsApp aku ya! 💌</p>
       <div id="TombolWA">
        <a onClick="menuju()">Balas 💌</a>
      </div>
@@ -83,26 +71,11 @@
   </div>
 
 <script>
-function fungsimau(){
-       fungsi=0;tes();
-       teksjudulakhir = "Yeayyy! 🥳";
-       tekskalimatakhir = "Makasii udah mau nerima<br>aku jadi pacar kamu, hihi 🥰💕";
-}
-function fungsigamau(){
-       fungsi=0;tes();
-       teksjudulakhir = "Yahhh 😭";
-       tekskalimatakhir = "Yaudah kalo kamu gamau,<br>biar aku aja yang jadi<br>pacar kamu, hehe 🤭💖";
-}
-
-teksjudulakhir2 = "I Love You";
-tekspalingakhir = "Jangan lupa balas pesan<br>ke WhatsApp aku ya! 💌";
-
-pesanwhatsapp = "Aku mau kok jadi pacar kamu ><";
-
-// 👉 fungsi buat buka WA ke nomor kamu
 function menuju(){
+  // nomor WA kamu
   var nomor = "625718412281"; 
-  window.location = "https://wa.me/" + nomor + "?text=" + encodeURIComponent(pesanwhatsapp);
+  // biarin text kosong, biar dia yang ngetik jawabannya
+  window.location = "https://wa.me/" + nomor;
 }
 
 const body = document.querySelector("body"); 
